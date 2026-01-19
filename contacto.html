@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | NIGGER-MAN</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>🌚 NIGGER-MAN</h1>
+        </div>
+        <h2>"La Justicia es solo una Ilusión bien Oscura."</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="biografia.html">Biografía</a></li>
+                <li><a href="misiones.html">Misiones</a></li>
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="formulario-contacto">
+            <h2>Busca mi NIGGA (Formulario de Contacto)</h2>
+            <form action="#" method="POST">
+                
+                <div class="campo">
+                    <label for="nombre">Nombre o Alias Cifrado:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                
+                <div class="campo">
+                    <label for="email">Email Temporal:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="campo-radio">
+                    <p>¿Quién me contacta?</p>
+                    <input type="radio" id="fan" name="tipo_usuario" value="aliado" checked>
+                    <label for="fan">Aliado en los NIGGAS</label>
+                    <input type="radio" id="enemigo" name="tipo_usuario" value="enemigo">
+                    <label for="enemigo">Enemigo con Información</label>
+                </div>
+
+                <div class="campo">
+                    <label for="ciudad">¿Cuál es tu Ubicación Oculta?</label>
+                    <select id="ciudad" name="ciudad" required>
+                        <option value="">-- Selecciona una ciudad --</option>
+                        <option value="castilla">Castilla y León</option>
+                        <option value="otra_es">Otro lugar en España</option>
+                        <option value="exterior">Fuera de España</option>
+                    </select>
+                </div>
+
+                <div class="campo-checkbox">
+                    <input type="checkbox" id="suscripcion" name="suscripcion" value="si">
+                    <label for="suscripcion">Acepto recibir misivas con conocimiento prohibido (Suscríbete).</label>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">El Mensaje a Entregar:</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-enviar">Transmitir en la Oscuridad</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 El Portal de NIGGER-MAN. </p>
+    </footer>
+
+</body>
+</html>
